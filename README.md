@@ -23,7 +23,7 @@ Tinkerer since I was 6 years old, always wanted to be an inventor, Computer Scie
 | **NutrAI** | Founder - Solo dev • JavaScript + Next.js + MongoDB | <https://nutrai.app> — Used by 40+ professionals |
 | **Kloom** | Co-Founded - Solo dev • Python + Godot | <https://kloomstudios.com/> — used in +10 countries |
 
-> *More builds:* One Song a Day (AI Music Recommendation), Clicky Code (Game), Cifras del Mundo (Trivia Multiplayer Game), HypeLoop (Making Waiting list Fun, WIP)
+> *More builds:* OneReferral (One Time Payment Stripe Referral System), One Song a Day (AI Music Recommendation), Clicky Code (Game), Cifras del Mundo (Trivia Multiplayer Game), HypeLoop (Making Waiting list Fun, WIP)
 
 ### Experience (TL;DR)
 
