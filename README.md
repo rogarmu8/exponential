@@ -36,7 +36,7 @@ Tinkerer since I was 6 years old, always wanted to be an inventor, Computer Scie
 ## How I Work
 
 - **Gets me pumped:** Shipping fast, collaborating with smart kind builders, solving real user pain.
-- **Disappoints me:** Over-engineering before validating, lack of user feedback, tech for tech’s sake.
+- **Disappoints me:** Over-engineering, lack of user feedback, tech for tech’s sake.
 - **Strengths:** Rapid prototyping, full-stack fluency, translating ideas into reality.
 - **Improvement points:** Continuously improving delegation and scaling team workflows.
 - **Known behaviours / comms style:** Async-first, inbox-zero mindset, cutting the fluff.
