@@ -50,7 +50,7 @@ Tinkerer since I was 6 years old, always wanted to be an inventor, Computer Scie
 - From Menorca (2000).
 - I like all kinds of building. From sewing bags to R/C Submarines.
 - I love team sports, such as football and padel. Into scuba. Ex-Violinist.
-- I practiced Cardistry for 3 years, building a small community arround it in Madrid.
+- I practiced Cardistry for 3 years, built a small community arround it in Madrid.
 
 ### My vision
 
